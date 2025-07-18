@@ -1,5 +1,3 @@
 [Home](Home)
 
-[Body](Body)
-
-[Footer](Footer)
+1. [Información](Contact)
