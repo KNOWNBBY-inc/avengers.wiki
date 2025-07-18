@@ -1,5 +1,5 @@
-# Header
+[Home](Home)
 
-## Body
+[Body](Body)
 
-### Footer
+[Footer](Footer)
